@@ -1,0 +1,81 @@
+a) index.html
+Save as: `index.html`
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LifeSwipe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Welcome to LifeSwipe 💖</h1>
+    <p>A cheerful Gen Z AI Hub 🚀</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>About</h2>
+      <p>This is a fun and vibrant space made with love, creativity, and AI ✨</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 LifeSwipe. All rights reserved.</p>
+  </footer>
+</body>
+</html>
+```
+### b) style.css
+Save as: `style.css`
+```css
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffcce6; /* Baby pink */
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: #333;
+}
+
+header {
+  background-color: #ff99cc;
+  padding: 20px;
+  border-bottom: 4px solid #ff66b2;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+main {
+  padding: 30px;
+}
+
+footer {
+  background-color: #ff99cc;
+  padding: 15px;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+}
+```
+
+### c) README.md
+Save as: `README.md`
+```markdown
+# LifeSwipe 💖
+
+Welcome to **LifeSwipe**, a cheerful Gen Z AI Hub 🚀
+
+## Features
+- Baby pink cheerful design 🎀
+- Simple and fun layout ✨
+- Perfect for GitHub + Vercel hosting 🌍
+
+---
+© 2025 LifeSwipe
+```
