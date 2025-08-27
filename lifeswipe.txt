@@ -63,19 +63,3 @@ footer {
   bottom: 0;
 }
 ```
-
-### c) README.md
-Save as: `README.md`
-```markdown
-# LifeSwipe 💖
-
-Welcome to **LifeSwipe**, a cheerful Gen Z AI Hub 🚀
-
-## Features
-- Baby pink cheerful design 🎀
-- Simple and fun layout ✨
-- Perfect for GitHub + Vercel hosting 🌍
-
----
-© 2025 LifeSwipe
-```
